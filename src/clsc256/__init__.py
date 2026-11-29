@@ -1,32 +1,21 @@
 from .protocol import (
     AuthenticationError,
+    CLSC256Session,
     CLSCError,
-    CLSCRatchetSession,
-    HardenedChaosEngine,
+    ModuleLWEKEM,
     PaddingError,
+    RatchetDesyncError,
     ReplayAttackError,
-    dynamic_inv_sbox,
-    dynamic_sbox,
-    gf_inv_ct,
-    gf_mul_ct,
+    SessionRole,
+    SpongeARX512,
     pad_iso7816,
     unpad_iso7816_ct,
     zeroize,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.9.0"
 __all__ = [
-    "CLSCRatchetSession",
-    "HardenedChaosEngine",
-    "CLSCError",
-    "AuthenticationError",
-    "ReplayAttackError",
-    "PaddingError",
-    "gf_mul_ct",
-    "gf_inv_ct",
-    "dynamic_sbox",
-    "dynamic_inv_sbox",
-    "pad_iso7816",
-    "unpad_iso7816_ct",
-    "zeroize",
+    "CLSC256Session", "SessionRole", "SpongeARX512", "ModuleLWEKEM",
+    "CLSCError", "AuthenticationError", "ReplayAttackError", "PaddingError", "RatchetDesyncError",
+    "pad_iso7816", "unpad_iso7816_ct", "zeroize",
 ]
