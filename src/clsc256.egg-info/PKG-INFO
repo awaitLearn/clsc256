@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: clsc256
+Version: 0.1.0
+Summary: Experimental Chaotic-Lattice Stream Cipher (CLSC-256-AEAD) over GF(2^8) with Symmetric Ratcheting
+Author-email: Your Name <your.email@example.com>
+License: MIT
+Project-URL: Homepage, https://github.com
+Project-URL: Issues, https://github.com/issues
+Keywords: cryptography,cipher,galois-field,aead,ratchet,security
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Security :: Cryptography
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
